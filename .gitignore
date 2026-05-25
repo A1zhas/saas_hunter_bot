@@ -1,0 +1,29 @@
+# Secrets & credentials
+.env
+*.session
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+bot_log.txt
+
+# Tests
+.pytest_cache/
+
+# IDE / Claude Code
+.claude/
+
